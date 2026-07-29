@@ -43,3 +43,38 @@ Highest-earning salary slab attrition	- 3.8% ("15k+")
 Avg monthly income	- $6.52K
 Avg tenure	- 7.04 years
 Avg age	- 36.92
+### 📊 Business Intelligence & Power BI Analytics Dashboard
+
+An interactive Power BI dashboard designed to transform raw business data into actionable insights through data modeling, DAX measures, and dynamic visualizations.
+
+---
+
+## 📸 Dashboard Overview
+<img width="1407" height="747" alt="image" src="https://github.com/user-attachments/assets/85c52d9a-dbf1-48a6-8f40-8179ec91fdd5" />
+<img width="1297" height="722" alt="Screenshot 2026-07-29 220304" src="https://github.com/user-attachments/assets/3ef201ea-5801-413c-aed0-d203e0660a39" />
+
+
+---
+
+## Key Features & Capabilities
+- **Interactive Visualizations:** Dynamic filtering, drill-through capabilities, and custom KPIs.
+- **Data Modeling:** Structured star-schema data architecture for efficient processing and querying.
+- **Advanced DAX Measures:** Custom DAX formulas built for dynamic aggregations, time-intelligence analysis, and metric performance.
+- **Data Transformation:** Automated Power Query ETL processes for data cleaning and schema standardizations.
+
+---
+
+## 🛠️ Tools & Technologies
+- **Business Intelligence Tool:** Microsoft Power BI Desktop
+- **Data Querying / ETL:** Power Query (M Language)
+- **Calculations:** DAX (Data Analysis Expressions)
+- **Data Sources:** Excel / CSV / SQL Database
+
+---
+
+## 📂 Repository Structure
+```text
+├── Data/                      # Sample datasets (or links to data sources)
+├── Reports/                   # Power BI file (.pbix)
+├── Screenshots/               # Images and visual demos of the dashboard
+└── README.md                  # Project documentation
