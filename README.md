@@ -19,6 +19,8 @@ A few more patterns worth sharing:
 → Employees in the lowest salary band left more than 5x as often 
    as those in the top band (21.6% vs. 3.8%)
 → Average tenure across the company is just over 7 years
+<img width="1307" height="660" alt="Screenshot 2026-07-29 221200" src="https://github.com/user-attachments/assets/4e4459c4-be0f-481c-b8cf-077cf4b8171d" />
+
 
 Building this pushed me deeper into DAX — writing measures for rate 
 comparisons instead of raw counts, debugging a broken KPI that was 
