@@ -1,0 +1,9 @@
+I recently built an interactive Customer Churn & Risk Analysis Dashboard analyzing 7,043 customers, highlighting 1,869 customers at risk (~26.54%–27% churn rate) alongside support ticket volume, billing patterns, and service adoption.
+
+Here are the key takeaways from the analysis:
+
+Contract type & tenure matter most: Month-to-month contracts (88.55% of churned/at-risk mix; 42.71% churn rate) and customers with <1 Year tenure (55.48% share; 47.44% churn rate) are far more likely to leave than long-term or multi-year contract customers.
+
+Internet & payment friction: Fiber optic users account for a high share of customers and show a 41.89% churn rate, while electronic check users also see elevated churn (45.29% in the risk view; 57.30% payment share in the churn view).
+
+Add-on services & household profile: Customers without add-ons like Tech Support (17%), Online Security (16%), or Device Protection (29%)—as well as those without partners or dependents—show higher churn tendencies, while gender splits are nearly even (49.76% female vs. 50.24% male).
